@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Techlogic</title>
+
+<!-- FUENTE -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ---------------------- */
+/* ESTILOS GENERALES */
+/* ---------------------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f4f4;
+    color:#222;
+    overflow-x:hidden;
+}
+
+/* ---------------------- */
+/* HEADER */
+/* ---------------------- */
+
+header{
+
+    position:fixed;
+    top:0;
+    width:100%;
+
+    background:rgba(0,0,0,0.9);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 40px;
+
+    z-index:1000;
+}
+
+.logo{
+    color:#ff5e00;
+    text-decoration:none;
+    font-size:30px;
+    font-weight:700;
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+
+    margin-left:25px;
+
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff5e00;
+}
+
+/* ---------------------- */
+/* HOME */
+/* ---------------------- */
+
+#home{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1600&auto=format&fit=crop");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+
+    padding:100px 70px;
+
+    color:white;
+}
+
+.home-content{
+
+    max-width:700px;
+
+    animation:entrada 1s ease;
+}
+
+.home-content h1{
+
+    font-size:75px;
+    margin-bottom:20px;
+}
+
+.home-content h2{
+
+    color:#ff5e00;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.home-content p{
+
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+/* ---------------------- */
+/* BOTONES */
+/* ---------------------- */
+
+.btn{
+
+    display:inline-block;
+
+    padding:12px 25px;
+
+    background:#ff5e00;
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    transition:0.3s;
+}
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+    background:#ff7b2e;
+}
+
+/* ---------------------- */
+/* INFORMACIÓN */
+/* ---------------------- */
+
+#informacion{
+
+    padding:80px 60px;
+
+    background:white;
+
+    display:flex;
+    gap:40px;
+
+    flex-wrap:wrap;
+}
+
+.texto{
+
+    flex:1;
+    min-width:300px;
+}
+
+.texto h3{
+
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.texto p{
+
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* ---------------------- */
+/* IMAGEN */
+/* ---------------------- */
+
+.imagen{
+
+    flex:1;
+    min-width:300px;
+
+    background:url("https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=1200&auto=format&fit=crop");
+
+    background-size:cover;
+    background-position:center;
+
+    min-height:350px;
+
+    border-radius:12px;
+}
+
+/* ---------------------- */
+/* ESTADÍSTICAS */
+/* ---------------------- */
+
+#estadisticas{
+
+    background:#111;
+
+    color:white;
+
+    display:flex;
+    justify-content:space-around;
+
+    flex-wrap:wrap;
+
+    padding:60px 30px;
+}
+
+.item{
+
+    text-align:center;
+    margin:20px;
+}
+
+.item h4{
+
+    font-size:50px;
+    color:#ff5e00;
+}
+
+.item p{
+
+    margin-top:10px;
+}
+
+/* ---------------------- */
+/* FOOTER */
+/* ---------------------- */
+
+footer{
+
+    background:black;
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+/* ---------------------- */
+/* ANIMACIÓN */
+/* ---------------------- */
+
+@keyframes entrada{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ---------------------- */
+/* RESPONSIVE */
+/* ---------------------- */
+
+@media(max-width:768px){
+
+    header{
+
+        flex-direction:column;
+        padding:15px;
+    }
+
+    nav{
+
+        margin-top:10px;
+    }
+
+    nav a{
+
+        margin:10px;
+        display:inline-block;
+    }
+
+    #home{
+
+        padding:120px 30px;
+    }
+
+    .home-content h1{
+
+        font-size:45px;
+    }
+
+    .home-content h2{
+
+        font-size:24px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <a href="index.html" class="logo">Techlogic</a>
+
+    <nav>
+
+        <a href="index.html">Inicio</a>
+        <a href="guias.html">Guías</a>
+        <a href="videos.html">Videos</a>
+        <a href="piezas.html">Piezas</a>
+        <a href="contacto.html">Contacto</a>
+
+    </nav>
+
+</header>
+
+<!-- HOME -->
+
+<section id="home">
+
+    <div class="home-content">
+
+        <h1>MecanicZone</h1>
+
+        <h2>Aprende mecánica paso a paso</h2>
+
+        <p>
+            Encuentra tutoriales, herramientas, piezas y videos
+            explicativos para aprender a reparar carros y motos
+            desde cero de manera fácil y práctica.
+        </p>
+
+        <a href="guias.html" class="btn">Ver guías</a>
+
+    </div>
+
+</section>
+
+<!-- INFORMACIÓN -->
+
+<section id="informacion">
+
+    <div class="texto">
+
+        <h3>Guías fáciles para principiantes</h3>
+
+        <p>
+            Nuestra página ayuda a personas que quieren aprender
+            mecánica automotriz mediante tutoriales sencillos
+            y explicaciones paso a paso.
+        </p>
+
+        <p>
+            También mostramos herramientas, piezas y videos
+            para que cualquier persona pueda entender cómo
+            cambiar componentes básicos de carros y motos.
+        </p>
+
+        <a href="videos.html" class="btn">Ver videos</a>
+
+    </div>
+
+    <div class="imagen"></div>
+
+</section>
+
+<!-- ESTADÍSTICAS -->
+
+<section id="estadisticas">
+
+    <div class="item">
+
+        <h4>120+</h4>
+        <p>Guías disponibles</p>
+
+    </div>
+
+    <div class="item">
+
+        <h4>85</h4>
+        <p>Videos tutoriales</p>
+
+    </div>
+
+    <div class="item">
+
+        <h4>300+</h4>
+        <p>Piezas explicadas</p>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 MecanicZone - Proyecto estudiantil
+    </p>
+
+</footer>
+
+<!-- ANIMACIÓN ENTRE PÁGINAS -->
+
+<script>
+
+document.querySelectorAll('a[href$=".html"]').forEach(link=>{
+
+    link.addEventListener("click", e=>{
+
+        e.preventDefault();
+
+        document.body.style.opacity="0";
+
+        setTimeout(()=>{
+
+            window.location.href=link.href;
+
+        },300);
+
+    });
+
+});
+
+</script>
+
+</body>
+
+</html>
